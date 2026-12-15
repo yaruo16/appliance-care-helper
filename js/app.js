@@ -16,6 +16,7 @@
     $$('.nav a').forEach(a => a.classList.toggle('on', a.dataset.route === page));
     $('#nav').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded', 'false');
     window.scrollTo(0, 0);
+    setTimeout(() => window.scrollTo(0, 0), 0); // 避免瀏覽器的錨點跳轉讓章節標題被固定頁首蓋住
   }
   window.addEventListener('hashchange', route);
   $('#menuBtn').addEventListener('click', () => {
@@ -62,8 +63,9 @@
     const names = allApplianceNames();
     $('#diagApp').innerHTML = `<option value="auto">讓系統自動判斷</option>` + names.map(n => `<option>${h(n)}</option>`).join('');
     $('#kbApp').innerHTML = `<option value="">全部</option>` + state.kb.appliances.map(a => `<option>${h(a.key)}</option>`).join('');
-    const prev = new Set($$('#planApps input:checked').map(i => i.value));
-    $('#planApps').innerHTML = names.map(n => `<label><input type="checkbox" value="${h(n)}" ${prev.size === 0 || prev.has(n) ? 'checked' : ''}> ${h(n)}${state.kb.appliances.some(a => a.key === n) ? '' : '（我的說明書）'}</label>`).join('');
+    // 之前取消勾選的保持取消，新加入的家電預設勾選
+    const unchecked = new Set($$('#planApps input:not(:checked)').map(i => i.value));
+    $('#planApps').innerHTML = names.map(n => `<label><input type="checkbox" value="${h(n)}" ${unchecked.has(n) ? '' : 'checked'}> ${h(n)}${state.kb.appliances.some(a => a.key === n) ? '' : '（我的說明書）'}</label>`).join('');
   }
 
   /* ───────── 1 故障診斷 ───────── */
