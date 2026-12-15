@@ -1,0 +1,1773 @@
+{
+ "version": 1,
+ "generatedFrom": [
+  "冷氣機.pdf",
+  "洗衣機.pdf"
+ ],
+ "pageNote": "page 為說明書印刷頁碼；pdfPage 為 PDF 檔的頁數",
+ "appliances": [
+  {
+   "key": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "pages": 32
+  },
+  {
+   "key": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "pages": 33
+  }
+ ],
+ "items": [
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 24,
+   "pdfPage": 25,
+   "id": "ac-no-run",
+   "kind": "故障排除",
+   "category": "不能運轉",
+   "symptom": "冷氣不能運轉",
+   "causes": [
+    "遙控器的電池電力不足",
+    "漏電斷路器關掉",
+    "電源開關關掉或保險絲斷掉",
+    "停電",
+    "搭載的室內機容量不恰當"
+   ],
+   "steps": [
+    "確認遙控器電池電力是否不足（說明書第23頁）",
+    "確認漏電斷路器是否關掉",
+    "確認電源開關是否關掉、保險絲是否斷掉",
+    "確認是否停電",
+    "確認搭載的室內機容量是否恰當"
+   ],
+   "warnings": [
+    "手部沾濕時，請勿操作電源開關，以免觸電（第2頁）"
+   ],
+   "callService": [
+    "保險絲或電源開關常斷掉、切掉",
+    "異物或水進到空調機內",
+    "開關動作不確實",
+    "電線破皮或過熱",
+    "室內機顯示部的「定時」指示燈閃爍及出現數字",
+    "有上列情形時，請立刻關掉冷氣機及專用電源開關，向服務站或原購買的經銷商洽詢（第24頁）"
+   ],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 24,
+   "pdfPage": 25,
+   "id": "ac-not-cold",
+   "kind": "故障排除",
+   "category": "不冷／不熱",
+   "symptom": "冷氣不冷或暖氣不熱",
+   "causes": [
+    "濾網堵塞",
+    "室溫設定不合適",
+    "上下風向板的位置不適當",
+    "室內機、室外機的吹出口及吸入口前有障礙物",
+    "風速設為「微」或「靜」風速",
+    "房間有超過冷氣、暖氣能力的熱源（多人進入、使用熱器具等）時，無法達到設定室溫（第2頁）"
+   ],
+   "steps": [
+    "檢查濾網是否堵塞，堵塞時依第25頁方法清洗濾網",
+    "確認室溫設定是否合適（第10頁）",
+    "確認上下風向板位置是否適當（第13頁）",
+    "移開室內機、室外機吹出口及吸入口前的障礙物",
+    "確認風速是否為「微」、「靜」風速（第9、10頁）"
+   ],
+   "warnings": [
+    "清理時請先關掉冷氣及專用的電源開關（第25頁）",
+    "請勿在未裝入濾網時運轉，以免灰塵進入導致故障（第25頁）"
+   ],
+   "callService": [
+    "保險絲或電源開關常斷掉、切掉",
+    "異物或水進到空調機內",
+    "開關動作不確實",
+    "電線破皮或過熱",
+    "室內機顯示部的「定時」指示燈閃爍及出現數字",
+    "有上列情形時，請立刻關掉冷氣機及專用電源開關，向服務站或原購買的經銷商洽詢（第24頁）"
+   ],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 13,
+   "pdfPage": 14,
+   "id": "ac-drip",
+   "kind": "故障排除",
+   "category": "滴水／結露",
+   "symptom": "風向板結露、滴水弄濕傢俱",
+   "causes": [
+    "冷氣運轉時門窗開放（房間濕度一直超過80%）、風向板向下或自動運轉長時間運轉，上下風向板會結露並滴下露水（第2頁）",
+    "冷氣運轉時長時間將風向板向下、向左、向右（第13頁）"
+   ],
+   "steps": [
+    "冷氣運轉時關上門窗，不要在高濕度狀態下長時間運轉",
+    "用遙控器把上下風向板調整在從上而下約20～70°的範圍內（第13頁）",
+    "避免長時間讓風向板向下、向左或向右"
+   ],
+   "warnings": [
+    "請用遙控器調整風向，以手扳動風向板是造成故障的原因（第13頁）",
+    "室內機上請不要放有水的容器（如花瓶），以免流入機體產生觸電危險（第2頁）"
+   ],
+   "callService": [
+    "異物或水進到空調機內時，請立刻關掉冷氣機及專用電源開關，速洽經銷商（第24頁）"
+   ],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 24,
+   "pdfPage": 25,
+   "id": "ac-smell",
+   "kind": "非故障現象",
+   "category": "異味",
+   "symptom": "從空調機吹出臭味",
+   "causes": [
+    "空氣中各種味道（香煙的煙、化妝品、食品等）附著於空調機內，被吹出來（第24頁）",
+    "凍結洗淨未完全執行完成而中斷，乾燥程序未完成，機體內部潮濕而容易有霉味（第18頁）",
+    "長時間不使用且內部潮濕，較易發霉（第25頁）",
+    "雜物、灰塵堵塞，使除濕水無法排出（第26頁）"
+   ],
+   "steps": [
+    "冷氣或除濕模式下按遙控器 [機體防霉] 鍵，可減少機體內部霉味（第19頁）",
+    "執行凍結洗淨時請在時間充足的情況下執行，確保完整執行（第18頁）",
+    "一個月以上不使用時，在晴天進行約半天的送風運轉讓內部乾燥（第25頁）"
+   ],
+   "warnings": [
+    "冷氣機的清洗需要專門技術，一般洗淨劑可能造成排水不良或零件、電氣品損壞，甚至觸電及火災（第2頁）"
+   ],
+   "callService": [
+    "使用久了因雜物、灰塵堵塞有味道時，最好做檢查維修（需收費），費用請向服務站或原購買的經銷商洽談（第26頁）"
+   ],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 24,
+   "pdfPage": 25,
+   "id": "ac-noise",
+   "kind": "非故障現象",
+   "category": "聲音",
+   "symptom": "冷氣有水流聲、噗咻、咔噹、咻咻、啪啪等聲音",
+   "causes": [
+    "有水流動或沸騰的聲音（嚕嚕）：冷媒流動聲，運轉開始、停止時特別明顯",
+    "「噗咻」或「咔噹」：改變冷媒流動方向時閥的切換、開關聲",
+    "「咻•咻」或「啪、啪」：溫度變化造成熱脹冷縮，或變更室內機馬達回轉數時的聲音",
+    "室外機運轉音變更：依室溫變更壓縮機回轉數"
+   ],
+   "steps": [
+    "以上聲音說明書列為「不是故障現象」，可繼續使用"
+   ],
+   "warnings": [],
+   "callService": [
+    "機體使用中若有異常聲音出現時，請向服務站或原購買的經銷商詢問（第2頁）"
+   ],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 24,
+   "pdfPage": 25,
+   "id": "ac-mist",
+   "kind": "非故障現象",
+   "category": "吹出霧氣／蒸氣",
+   "symptom": "冷氣吹出口噴出霧氣，或室外機冒蒸氣",
+   "causes": [
+    "冷氣或除濕運轉中，低溫高濕時房間空氣被冷卻形成霧",
+    "除霜運轉時，熱交換器上的霜溶解、蒸發而產生蒸氣",
+    "凍結洗淨過程中吹出口可能有霧氣、水蒸氣（第18頁）"
+   ],
+   "steps": [
+    "以上為說明書列出的非故障現象",
+    "執行凍結洗淨時可微開門窗保持通風，避免室內潮濕（第18頁）"
+   ],
+   "warnings": [
+    "切勿使用任何方法加速除霜過程或對除霜之清理（第3頁）"
+   ],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 24,
+   "pdfPage": 25,
+   "id": "ac-keep-run",
+   "kind": "非故障現象",
+   "category": "停止後仍運轉／指示燈閃爍",
+   "symptom": "停止暖氣後冷氣仍在運轉，或運轉指示燈點亮→閃爍→點亮",
+   "causes": [
+    "停止暖氣運轉後仍運轉：自動快速除霜動作",
+    "運轉指示燈點亮→閃爍→點亮：預熱運轉中停止→運轉、或由冷氣切換為暖氣時，保護回路及預熱感應器作動"
+   ],
+   "steps": [
+    "以上為說明書列出的非故障現象"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 24,
+   "pdfPage": 25,
+   "id": "ac-timer-blink",
+   "kind": "故障排除",
+   "category": "定時指示燈閃爍",
+   "symptom": "室內機顯示部的「定時」指示燈閃爍並出現數字",
+   "causes": [
+    "說明書表示由閃爍次數可以知道故障原因（說明書未列出各次數代表的原因）"
+   ],
+   "steps": [
+    "切掉電源開關前，先確認閃爍次數及出現的數字並記下",
+    "立刻關掉冷氣機及專用的電源開關",
+    "向服務站或原購買的經銷商洽詢，並告知閃爍次數與數字"
+   ],
+   "callService": [
+    "定時指示燈閃爍並出現數字時，請速洽經銷商"
+   ],
+   "warnings": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 3,
+   "pdfPage": 4,
+   "id": "ac-burning",
+   "kind": "安全",
+   "category": "焦味／電線過熱",
+   "symptom": "冷氣有焦味、電線破皮或過熱等異常",
+   "causes": [
+    "機體異常"
+   ],
+   "steps": [
+    "停止運轉",
+    "關掉電源開關",
+    "通知服務站或原購買的經銷商"
+   ],
+   "warnings": [
+    "有異常而照舊連續運轉，會造成故障、觸電、火災等（第3頁）",
+    "維修請直接向服務站或原購買的經銷商接洽，自己修理不完全會有觸電、火災的危險（第3頁）",
+    "若電源線損壞，必須由製造廠或其服務處或具有相關資格的人員更換（第3頁）"
+   ],
+   "callService": [
+    "電線破皮或過熱",
+    "有焦味等異常時"
+   ],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 2,
+   "pdfPage": 3,
+   "id": "ac-thunder",
+   "kind": "安全",
+   "category": "打雷",
+   "symptom": "快要打雷時冷氣怎麼辦",
+   "causes": [],
+   "steps": [
+    "有打雷之可能時，停止運轉",
+    "關掉電源開關，避免發生故障"
+   ],
+   "warnings": [
+    "請勿以金屬或銅線當做保險絲，以免故障或火災（第2頁）"
+   ],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 23,
+   "pdfPage": 24,
+   "id": "ac-remote",
+   "kind": "故障排除",
+   "category": "遙控器",
+   "symptom": "遙控器沒反應、液晶顯示變淡或遙控距離變短",
+   "causes": [
+    "電池電力不足（出現閃爍的電池符號、液晶顯示越來越淡或遙控距離變短）"
+   ],
+   "steps": [
+    "輕壓遙控器背面蓋子上的標示，將蓋子往下推出",
+    "更換電池",
+    "更換後仍無法正常操作時，將電池取出，經5秒以上再重新裝入，或以細棒按下重置鍵"
+   ],
+   "warnings": [
+    "請勿將新舊電池、不同種類的電池混合使用，以免漏液及破裂",
+    "長時間不使用，請將電池取出"
+   ],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 17,
+   "pdfPage": 18,
+   "id": "ac-freeze-wash-not-run",
+   "kind": "故障排除",
+   "category": "凍結洗淨",
+   "symptom": "按了凍結洗淨卻不執行",
+   "causes": [
+    "前一回凍結洗淨完成後60分鐘內",
+    "環境偵測階段時溫、濕度不在運轉條件內（室外2～46℃、室內10～32℃、相對濕度30～85%）",
+    "凍結洗淨中接收到空調運轉要求，會以空調為優先並停止凍結洗淨",
+    "一對多機體其中有室內機仍執行空調運轉"
+   ],
+   "steps": [
+    "機體於停止狀態下按遙控器 [凍結洗淨] 鍵，聽到「嗶」聲即開始",
+    "前30秒為環境偵測，室溫顯示器閃爍「CL」",
+    "執行完畢後室溫顯示器會回復顯示現在溫度"
+   ],
+   "warnings": [
+    "凍結洗淨過程中停電，恢復供電後將不會繼續執行（第18頁）"
+   ],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 18,
+   "pdfPage": 19,
+   "id": "ac-freeze-wash-phenomena",
+   "kind": "非故障現象",
+   "category": "凍結洗淨",
+   "symptom": "凍結洗淨時熱交換器結霜、吹出霧氣、有啪啪咻咻聲",
+   "causes": [
+    "凍結洗淨時熱交換器表面會有白色的霜",
+    "室內機內部溫度稍微下降，吹出口可能有霧氣散出、產生些微水蒸氣",
+    "結霜、化霜時可能有「啪、啪」、「咻、咻」的聲音",
+    "高溫低濕時熱交換器可能沒有結霜"
+   ],
+   "steps": [
+    "以上說明書列為正常現象",
+    "建議微開門或窗戶保持室內通風",
+    "可於白天或外出時執行，以免夜晚安靜時聽到聲音"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 26,
+   "pdfPage": 27,
+   "id": "ac-pm25-wrong",
+   "kind": "故障排除",
+   "category": "PM2.5 感知器",
+   "symptom": "空氣品質良好卻顯示偵測到灰塵（PM2.5 誤偵測）",
+   "causes": [
+    "PM2.5 感知器髒污，無法正常偵測"
+   ],
+   "steps": [
+    "拔下電源插頭",
+    "用手指按壓上部卡榫處後往下掀開 PM2.5 感知器外蓋",
+    "用乾棉花棒擦拭鏡片，清除鏡片周圍灰塵",
+    "難清除時先用略沾水的棉花棒擦拭，再用乾棉花棒擦乾",
+    "清除完畢後往上蓋回外蓋"
+   ],
+   "warnings": [
+    "請務必在拔下電源插頭的狀態下進行",
+    "請勿對鏡片過度施力，以免損壞",
+    "請勿將乾棉花棒插入鏡片以外的其他部位"
+   ],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 25,
+   "pdfPage": 26,
+   "id": "ac-m-filter",
+   "kind": "保養",
+   "category": "濾網",
+   "symptom": "空氣過濾網清洗",
+   "maintItem": "空氣過濾網清洗",
+   "interval": "為節省電力，至少每二週清洗一次",
+   "intervalDays": 14,
+   "usageRule": null,
+   "steps": [
+    "關掉冷氣及專用的電源開關",
+    "掀開面板，拿起空氣過濾網向外拉取出",
+    "用吸塵器吸取灰塵；很髒時用中性洗劑清洗，再用清水沖洗",
+    "放在陰涼的地方晾乾",
+    "確實裝回原來的位置（濾網上有○前的一面）"
+   ],
+   "warnings": [
+    "手部沾濕時請勿操作電源開關，以防觸電",
+    "請勿用40℃以上的清水清洗，以免濾網收縮變形",
+    "請勿在未裝入濾網時運轉",
+    "請勿自行添加外購之濾網"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 25,
+   "pdfPage": 26,
+   "id": "ac-m-catalyst",
+   "kind": "保養",
+   "category": "濾網",
+   "symptom": "高分子鈦觸媒濾網、空清濾網清潔",
+   "maintItem": "高分子鈦觸媒濾網、空清濾網清潔",
+   "interval": "濾網髒污時",
+   "intervalDays": null,
+   "steps": [
+    "在室內機裝飾框中間凹槽內直接取下",
+    "置於陽光下曝晒30分鐘",
+    "以清水沖洗，再以乾布吸乾水份",
+    "置於陰涼處晾乾"
+   ],
+   "warnings": [
+    "清洗時請勿用手搓揉濾網，以免變形",
+    "破損或過於髒污須更換時，請向服務站購買新的濾網"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 17,
+   "pdfPage": 18,
+   "id": "ac-m-freeze",
+   "kind": "保養",
+   "category": "凍結洗淨",
+   "symptom": "凍結洗淨（清潔室內機熱交換器）",
+   "maintItem": "執行凍結洗淨",
+   "interval": "出現洗淨提示時（運轉累積時間達約100小時以上，開關機時室溫顯示器閃爍「CL」15秒）",
+   "intervalDays": null,
+   "usageRule": {
+    "type": "hours",
+    "hours": 100
+   },
+   "steps": [
+    "機體於停止狀態下按遙控器 [凍結洗淨] 鍵",
+    "等待執行完畢（最長約86分鐘），過程為凍結洗淨→熱風乾燥→電離抑菌",
+    "請在時間充足時執行，確保完整執行"
+   ],
+   "warnings": [
+    "凍結洗淨無法沖洗掉所有污垢與黴菌，仍需半年～一年做定期檢查保養（第18頁）"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 26,
+   "pdfPage": 27,
+   "id": "ac-m-pm25",
+   "kind": "保養",
+   "category": "PM2.5 感知器",
+   "symptom": "PM2.5 感知器清潔",
+   "maintItem": "PM2.5 感知器鏡片清潔",
+   "interval": "至少每3～6個月清潔1次",
+   "intervalDays": 90,
+   "steps": [
+    "拔下電源插頭",
+    "掀開 PM2.5 感知器外蓋",
+    "用乾棉花棒擦拭鏡片",
+    "蓋回外蓋"
+   ],
+   "warnings": [
+    "請勿對鏡片過度施力"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 26,
+   "pdfPage": 27,
+   "id": "ac-m-check",
+   "kind": "保養",
+   "category": "定期點檢",
+   "symptom": "定期點檢（接地線、安裝台）",
+   "maintItem": "定期點檢：接地線、安裝台",
+   "interval": "半年～一年，或使用季節開始或終了時做一次",
+   "intervalDays": 180,
+   "steps": [
+    "檢查接地線有沒有脫落或中途斷掉",
+    "檢查安裝台有沒有嚴重生銹、室外機有沒有傾斜等不安定情形",
+    "檢查並清潔散熱器，避免灰塵阻塞"
+   ],
+   "callService": [
+    "有不明白之處，請與服務站或原購買的經銷商聯絡"
+   ],
+   "causes": [],
+   "warnings": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 23,
+   "pdfPage": 24,
+   "id": "ac-m-battery",
+   "kind": "保養",
+   "category": "遙控器",
+   "symptom": "遙控器電池更換",
+   "maintItem": "遙控器電池更換",
+   "interval": "正常使用下電池壽命約1年",
+   "intervalDays": 365,
+   "steps": [
+    "將遙控器背面蓋子往下推出",
+    "更換新電池（勿新舊、不同種類混用）"
+   ],
+   "causes": [],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 25,
+   "pdfPage": 26,
+   "id": "ac-m-longstop",
+   "kind": "保養",
+   "category": "長期不用",
+   "symptom": "長時間（1個月以上）不使用時",
+   "maintItem": "長期不用前的處理",
+   "interval": "長時間（1個月以上）不使用時",
+   "intervalDays": null,
+   "steps": [
+    "在晴天進行約半天的送風運轉，使室內機內部乾燥",
+    "關掉電源開關",
+    "取出遙控器內的乾電池"
+   ],
+   "warnings": [
+    "長時間不運轉後再次使用時，請連繫服務站或原購買的經銷商做檢查及運轉確認（第2頁）"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 25,
+   "pdfPage": 26,
+   "id": "ac-m-body",
+   "kind": "保養",
+   "category": "機體清潔",
+   "symptom": "機體清潔擦拭",
+   "maintItem": "機體擦拭",
+   "interval": "機體髒時",
+   "intervalDays": null,
+   "steps": [
+    "用柔軟的布擦拭",
+    "很髒時用擰乾的布擦拭，加中性洗劑效果更好"
+   ],
+   "warnings": [
+    "請勿使用揮發油、稀釋液、磨粉等",
+    "請勿使用40℃以上的水清洗"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "冷氣機",
+   "brand": "日立 HITACHI",
+   "model": "RAS-110NT／RAS-125NT（室內機）、RAC-110NP／RAC-125NP（室外機）",
+   "source": "冷氣機.pdf",
+   "page": 26,
+   "pdfPage": 27,
+   "id": "ac-m-silver",
+   "kind": "保養",
+   "category": "銀離子模組",
+   "symptom": "銀離子模組更換",
+   "maintItem": "銀離子模組更換",
+   "interval": "使用壽命約7～10年（網袋內銀離子完全溶解時需更換）",
+   "intervalDays": null,
+   "steps": [
+    "向全省經銷商或服務站購買並洽談更換"
+   ],
+   "warnings": [
+    "銀離子須由經銷商或服務站專業人員更換"
+   ],
+   "callService": [
+    "需要更換銀離子模組時"
+   ],
+   "causes": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 50,
+   "pdfPage": 26,
+   "id": "wm-dry-slow",
+   "kind": "故障排除",
+   "category": "乾衣",
+   "symptom": "衣服不容易乾、乾衣時間很長",
+   "causes": [
+    "乾衣過濾網上有碎屑附著",
+    "在乾衣過濾網上放置物品，或用衣物覆蓋排氣口",
+    "乾衣過濾網、乾衣過濾網（內側）網孔阻塞（乾衣過濾網燈閃爍）",
+    "洗滌量過多",
+    "不容易乾的衣物（棉類）或厚衣物很多",
+    "放入大量毛巾進行「洗衣-乾衣」",
+    "脫水不夠完全",
+    "運轉中途多次打開門蓋",
+    "室溫5℃以下",
+    "機體背面和牆壁接觸、設置於密閉狹窄處、排水管連接不正確"
+   ],
+   "steps": [
+    "取下乾衣過濾網清除碎屑（P.40）",
+    "網孔阻塞時用溫水徹底洗淨再充分晾乾（P.41）",
+    "不要在乾衣過濾網上放東西，不要覆蓋排氣口",
+    "洗滌量控制在各行程限定容量以下（P.18）",
+    "棉類多時定時追加乾衣時間；厚衣物選「厚衣」乾衣（P.31）",
+    "毛巾多時加入其他衣物（2～3成）一起運轉",
+    "不容易乾的衣物把「脫水」設為最長時間",
+    "機體背面與牆壁距離1cm以上"
+   ],
+   "warnings": [
+    "棉絮過濾網（乾衣過濾網）須經常清洗（P.4）"
+   ],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 52,
+   "pdfPage": 27,
+   "id": "wm-foam-many",
+   "kind": "故障排除",
+   "category": "泡沫",
+   "symptom": "泡沫很多，泡沫附著在門蓋內側",
+   "causes": [
+    "洗劑放入過多",
+    "自動投入的洗劑投入量設定為「較多」",
+    "已使用自動投入又用手動方式投入洗劑",
+    "在「標準」行程使用液體中性洗劑（冷洗精）",
+    "「槽洗淨」行程使用含氧系漂白劑、廚房用含氯系漂白劑或市售含界面活性劑的洗衣槽清潔劑"
+   ],
+   "steps": [
+    "減少洗劑量",
+    "增加洗清次數，或更改為「注水洗清」",
+    "槽洗淨請使用本公司洗衣槽清潔劑（P.63）或市售衣物用含氯系漂白劑"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 52,
+   "pdfPage": 27,
+   "id": "wm-foam-few",
+   "kind": "非故障現象",
+   "category": "泡沫",
+   "symptom": "泡沫很少",
+   "causes": [
+    "把粉末洗劑直接放進洗衣槽內",
+    "洗劑種類（低發泡型）、洗劑量、水質、水溫、水量等因素",
+    "衣物量很多或污垢嚴重時"
+   ],
+   "steps": [
+    "粉末洗劑請務必放入手動投入口（P.22）"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 51,
+   "pdfPage": 26,
+   "id": "wm-detergent-undissolved",
+   "kind": "故障排除",
+   "category": "洗劑／柔軟劑",
+   "symptom": "洗劑溶解不完全",
+   "causes": [
+    "粉末洗劑直接放進洗衣槽",
+    "預約時用粉末洗劑和液體漂白劑、或液體洗劑和粉末漂白劑組合手動投入，長時間放置會凝固",
+    "部分品牌洗劑水溫低時不容易溶解",
+    "洗衣槽內已有水或注水結束後才倒入洗劑",
+    "洗劑結塊或在手動投入口濕的狀態下放入",
+    "給水過濾網有碎屑堆積或出水狀態變差"
+   ],
+   "steps": [
+    "粉末洗劑務必放入手動投入口（P.22）",
+    "預約時請用液體搭配液體或粉末搭配粉末",
+    "先充分溶解後再倒進手動投入口",
+    "以約1杯的水傾倒進手動投入口",
+    "使用井水等雜質多的水時，需經常清洗給水過濾網（P.55）"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 51,
+   "pdfPage": 26,
+   "id": "wm-softener-left",
+   "kind": "故障排除",
+   "category": "洗劑／柔軟劑",
+   "symptom": "柔軟劑的手動投入口有水、柔軟劑殘留",
+   "causes": [
+    "手動投入口上沾滿了柔軟劑",
+    "部分柔軟劑難以流動或加少量水會硬化"
+   ],
+   "steps": [
+    "拆下蓋子，用柔軟的布或棉花棒清潔盒內及蓋子背面",
+    "先以同量的水充分溶解後再放入手動投入口"
+   ],
+   "warnings": [
+    "「浸泡（約40℃）」行程中柔軟劑可能少量殘留，並非異常"
+   ],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 51,
+   "pdfPage": 26,
+   "id": "wm-softener-noeffect",
+   "kind": "故障排除",
+   "category": "洗劑／柔軟劑",
+   "symptom": "柔軟劑沒有效果",
+   "causes": [
+    "柔軟劑放入超過手動投入口「MAX」的位置（超過時因構造關係會立即流出）"
+   ],
+   "steps": [
+    "請勿放入超過「MAX」的位置（P.22）"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 51,
+   "pdfPage": 26,
+   "id": "wm-water-inout",
+   "kind": "非故障現象",
+   "category": "洗衣",
+   "symptom": "運轉過程中一直注水或排水",
+   "causes": [
+    "水量下降會自動再注水",
+    "衣物很多時可能再注入幾次水",
+    "用水沖掉堆積在乾衣路徑的線屑",
+    "泡沫很多時會反覆「排水→注水」去除泡沫",
+    "「預洗淨」行程中途會先排水1次再重新注水"
+   ],
+   "steps": [
+    "以上為說明書列出的正常運轉內容"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 52,
+   "pdfPage": 27,
+   "id": "wm-rinse-spin",
+   "kind": "非故障現象",
+   "category": "洗清、脫水",
+   "symptom": "脫水中又回去洗清、脫水途中有各種運轉",
+   "causes": [
+    "「洗清」在注水前會先排水→脫水",
+    "衣物偏向一邊時，為自動修正可能返回「洗清」",
+    "脫水中途會進行蓬鬆衣物或吹出溫風排除濕氣的運轉"
+   ],
+   "steps": [
+    "以上為說明書列出的正常運轉內容"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 52,
+   "pdfPage": 27,
+   "id": "wm-dry-wet-filter",
+   "kind": "非故障現象",
+   "category": "乾衣",
+   "symptom": "乾衣後門蓋、洗衣槽有水滴，乾衣過濾網濕濕的",
+   "causes": [
+    "洗衣、乾衣運轉中的水氣使乾衣過濾網濡溼",
+    "門蓋結構關係，衣物乾了仍可能有水滴（定時乾衣、衣物過多或厚衣物多、過濾網網孔阻塞、脫水時間縮短時）"
+   ],
+   "steps": [
+    "將乾衣過濾網充分晾乾（以免黴菌生成）",
+    "擦掉水滴"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 53,
+   "pdfPage": 27,
+   "id": "wm-no-button",
+   "kind": "故障排除",
+   "category": "機體",
+   "symptom": "無法進行按鍵操作",
+   "causes": [
+    "啟動後要更改「洗衣」結束前的內容",
+    "啟動後要更改行程或「洗清」之後的內容",
+    "nanoe X「強效槽除菌」待機中"
+   ],
+   "steps": [
+    "要更改洗衣結束前的內容：按「暫停」後再操作",
+    "要更改行程或洗清後內容：請重新啟動電源",
+    "強效槽除菌待機中：請重新啟動電源"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 53,
+   "pdfPage": 27,
+   "id": "wm-door-locked",
+   "kind": "故障排除",
+   "category": "門蓋",
+   "symptom": "門蓋打不開、門蓋沒有打開",
+   "causes": [
+    "運轉中、預約中、「鬆柔保持中」、WiFi 遠端控制待機中，門蓋被鎖定",
+    "設定了兒童安全鎖（啟動電源時顯示「CL」約5秒）",
+    "水溫高的時候門蓋會被鎖定（鎖燈亮＋「高溫」閃爍）"
+   ],
+   "steps": [
+    "在電源「開」的時候觀察顯示內容檢查原因",
+    "解除門蓋鎖定方法見 P.9",
+    "兒童安全鎖：關上門蓋，按電源（開），再按住「洗乾切換」5秒以上；解除時進行相同操作（P.4）"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 53,
+   "pdfPage": 27,
+   "id": "wm-door-leak",
+   "kind": "故障排除",
+   "category": "漏水",
+   "symptom": "從門蓋縫隙漏出水",
+   "causes": [
+    "門蓋邊緣沾黏頭髮時，水可能通過頭髮滴在門蓋外"
+   ],
+   "steps": [
+    "以柔軟的布擦拭門蓋邊緣周圍及內側的線屑、水滴、毛髮",
+    "掀開門蓋邊緣，清除孔洞部的線屑等雜物（P.40）"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 53,
+   "pdfPage": 27,
+   "id": "wm-drain-leak",
+   "kind": "故障排除",
+   "category": "漏水",
+   "symptom": "排水口周圍潮濕、水漏出來",
+   "causes": [
+    "泡沫很多時，含泡沫的洗滌水不容易排下去，水或泡沫從排水口溢出"
+   ],
+   "steps": [
+    "減少洗劑的使用量"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 53,
+   "pdfPage": 27,
+   "id": "wm-smell",
+   "kind": "故障排除",
+   "category": "異味",
+   "symptom": "洗衣機發出異味、有臭味",
+   "causes": [
+    "運轉結束後沒有立刻取出衣物",
+    "門蓋邊緣內側髒污",
+    "洗衣槽髒污",
+    "聞到下水溝的臭味",
+    "購買後短暫出現的機器味（橡膠或樹脂）"
+   ],
+   "steps": [
+    "運轉結束後請立刻取出衣物",
+    "保養門蓋邊緣的內側（P.40）",
+    "使用洗衣槽清潔劑保養洗衣槽（P.39）",
+    "有下水溝臭味時，將排水管中途拉高至約10cm（P.50）",
+    "購買後的機器味會隨著使用而淡化"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 53,
+   "pdfPage": 27,
+   "id": "wm-prewash",
+   "kind": "故障排除",
+   "category": "機體",
+   "symptom": "無法選擇「預洗淨」",
+   "causes": [
+    "洗劑沒有設定成自動投入",
+    "在「自選」行程設為不進行「洗衣」"
+   ],
+   "steps": [
+    "請將洗劑設定成自動投入（P.20）"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 54,
+   "pdfPage": 28,
+   "id": "wm-time-longer",
+   "kind": "非故障現象",
+   "category": "顯示",
+   "symptom": "洗衣時間比顯示時間長、剩餘時間突然改變",
+   "causes": [
+    "排水管或排水口有問題（參考 U11）",
+    "泡沫很多時為了消除泡沫",
+    "衣物偏向一邊時為自動修正偏向（衣物太多或太少時容易出現）",
+    "溫水行程會根據水溫自動調整時間"
+   ],
+   "steps": [
+    "檢查排水管、排水口（P.56「U11」）",
+    "泡沫多時減少洗劑量"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 54,
+   "pdfPage": 28,
+   "id": "wm-dry-time",
+   "kind": "故障排除",
+   "category": "顯示",
+   "symptom": "乾衣中剩餘時間沒有減少或突然減少",
+   "causes": [
+    "顯示時間僅供參考，會依衣物種類和乾燥狀態自動調整",
+    "1小時以上剩餘時間沒有減少時，可能是乾衣過濾網網孔阻塞或脫水時間不夠"
+   ],
+   "steps": [
+    "保養乾衣過濾網（P.40）"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 55,
+   "pdfPage": 28,
+   "id": "wm-power-out",
+   "kind": "故障排除",
+   "category": "停電",
+   "symptom": "停電或斷路器跳開（保險絲／保護斷路器跳開）",
+   "causes": [
+    "會在門蓋鎖定的狀態停止運轉，復電也不會自動恢復運轉"
+   ],
+   "steps": [
+    "復電後，啟動電源為「開」，再次運轉"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 55,
+   "pdfPage": 28,
+   "id": "wm-muddy",
+   "kind": "故障排除",
+   "category": "給水",
+   "symptom": "冒出混濁的水",
+   "causes": [
+    "停水過後的混濁水"
+   ],
+   "steps": [
+    "停水過後，請等待水恢復乾淨後再運轉"
+   ],
+   "warnings": [
+    "停水後的混濁水可能造成衣物泛黃或污染"
+   ],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 55,
+   "pdfPage": 28,
+   "id": "wm-frozen",
+   "kind": "故障排除",
+   "category": "給水",
+   "symptom": "給水管結冰",
+   "causes": [
+    "天冷給水管結冰"
+   ],
+   "steps": [
+    "用熱毛巾包住連接部",
+    "拆下給水管，浸在溫水裡（50℃以下）",
+    "在洗衣槽內倒入2～3L的溫水"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 55,
+   "pdfPage": 28,
+   "id": "wm-weak-water",
+   "kind": "故障排除",
+   "category": "給水",
+   "symptom": "出水狀態變差、水流變小",
+   "causes": [
+    "給水過濾網上有碎屑"
+   ],
+   "steps": [
+    "關閉水龍頭，按電源（開）",
+    "關上門蓋，按「啟動/暫停」",
+    "約2分鐘後排掉水管內的水，按電源（關）",
+    "鬆開螺帽，卸下水管（用毛巾接住殘留的水）",
+    "清理給水過濾網（不拆卸）",
+    "水平對準螺帽和給水閥螺絲，確實鎖緊螺帽（傾斜會造成漏水）"
+   ],
+   "warnings": [
+    "為防止水飛濺，請依照程序進行，並設定為手動投入再進行"
+   ],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 56,
+   "pdfPage": 29,
+   "id": "wm-u04",
+   "kind": "錯誤代碼",
+   "category": "錯誤顯示",
+   "symptom": "顯示 U04：乾衣過濾網阻塞",
+   "causes": [
+    "乾衣過濾網阻塞"
+   ],
+   "steps": [
+    "關閉電源",
+    "取下乾衣過濾網和乾衣過濾網（內側）用水清洗乾淨（P.40）"
+   ],
+   "callService": [
+    "如此還是無法修復時，拔掉電源插頭，並連絡本公司服務站處理"
+   ],
+   "warnings": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 56,
+   "pdfPage": 29,
+   "id": "wm-u11",
+   "kind": "錯誤代碼",
+   "category": "錯誤顯示",
+   "symptom": "顯示 U11：無法排水",
+   "causes": [
+    "排水管沒有倒下",
+    "排水過濾網或排水口髒污堵塞",
+    "排水管收納架或排水管安裝、連接不正確",
+    "排水管結冰或破損",
+    "排水管前端浸泡在水中",
+    "延長管長度超過2m"
+   ],
+   "steps": [
+    "將排水管倒下",
+    "清理排水過濾網和排水口",
+    "確認排水管收納架、排水管安裝正確",
+    "確認排水管沒有結冰、破損，前端沒有浸在水中",
+    "確認延長管長度不超過2m",
+    "按「啟動/暫停」鍵再度運轉"
+   ],
+   "callService": [
+    "檢查過上述事項後仍出現錯誤顯示時，請和本公司服務站連絡"
+   ],
+   "warnings": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 56,
+   "pdfPage": 29,
+   "id": "wm-u12",
+   "kind": "錯誤代碼",
+   "category": "錯誤顯示",
+   "symptom": "顯示 U12：門蓋開啟",
+   "causes": [
+    "門蓋沒有關閉或門蓋鎖沒有確實鎖上"
+   ],
+   "steps": [
+    "關上門蓋並確定門蓋鎖確實鎖上",
+    "已是關閉時，打開門蓋後再關閉",
+    "門蓋打不開時，確實按壓門蓋",
+    "按「啟動/暫停」鍵再度運轉"
+   ],
+   "callService": [
+    "如此還是無法修復時，拔掉電源插頭，並連絡本公司服務站處理"
+   ],
+   "warnings": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 56,
+   "pdfPage": 29,
+   "id": "wm-u13",
+   "kind": "錯誤代碼",
+   "category": "錯誤顯示",
+   "symptom": "顯示 U13：無法脫水",
+   "causes": [
+    "衣物太少",
+    "衣物太多或糾結",
+    "大件品（毛巾布床單、柔道服等）很多",
+    "只洗滌裝入洗衣網的衣物",
+    "機體搖晃或設置在傾斜地面",
+    "排水管、排水口有問題",
+    "「脫水啟動」設定為抑制振動、音量"
+   ],
+   "steps": [
+    "確認衣物狀態，關上門蓋",
+    "衣物太少時多放入1～2條浴巾",
+    "衣物太多時解開糾結",
+    "減少大件品",
+    "不要只洗滌裝入洗衣網的衣物",
+    "檢查機體是否搖晃或傾斜",
+    "檢查排水管、排水口（參照 U11）",
+    "確認「脫水啟動」設定（P.36）",
+    "按「啟動/暫停」鍵再度運轉"
+   ],
+   "callService": [
+    "如此還是無法修復時，拔掉電源插頭，並連絡本公司服務站處理"
+   ],
+   "warnings": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 56,
+   "pdfPage": 29,
+   "id": "wm-u14",
+   "kind": "錯誤代碼",
+   "category": "錯誤顯示",
+   "symptom": "顯示 U14：無法注水",
+   "causes": [
+    "水龍頭沒打開",
+    "給水過濾網有碎屑等堵塞",
+    "自來水、給水管結冰",
+    "停水中"
+   ],
+   "steps": [
+    "打開水龍頭",
+    "檢查給水過濾網是否堵塞（P.55）",
+    "確認自來水、給水管是否結冰",
+    "確認是否停水",
+    "按「啟動/暫停」鍵再度運轉"
+   ],
+   "callService": [
+    "如此還是無法修復時，拔掉電源插頭，並連絡本公司服務站處理"
+   ],
+   "warnings": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 56,
+   "pdfPage": 29,
+   "id": "wm-u18",
+   "kind": "錯誤代碼",
+   "category": "錯誤顯示",
+   "symptom": "顯示 U18：排水過濾網安裝不良",
+   "causes": [
+    "排水過濾網沒有正確安裝或在鬆脫狀態"
+   ],
+   "steps": [
+    "將「TOP」朝上，對準標記插進去",
+    "旋轉直到標記對準為止（P.41）"
+   ],
+   "warnings": [
+    "排水過濾網不可在運轉中拆下，洗衣槽內的水會大量溢出（P.41）"
+   ],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 56,
+   "pdfPage": 29,
+   "id": "wm-h",
+   "kind": "錯誤代碼",
+   "category": "錯誤顯示",
+   "symptom": "顯示 H 加數字：請委託檢查、維修",
+   "causes": [
+    "說明書未列出各 H 代碼的原因"
+   ],
+   "steps": [
+    "立即關閉水龍頭",
+    "確認「H」後方的2位數字",
+    "拔掉電源插頭"
+   ],
+   "callService": [
+    "顯示「H」和數字時，請連絡本公司服務站處理，並告知顯示內容"
+   ],
+   "warnings": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 5,
+   "pdfPage": 3,
+   "id": "wm-emergency",
+   "kind": "安全",
+   "category": "緊急處理",
+   "symptom": "洗衣機發生異常或故障（燒焦味、異常發熱、有時通電有時不通電）",
+   "causes": [
+    "啟動洗衣機卻沒有運轉",
+    "按押電源開關時，有時通電有時不通電",
+    "使用時有異常的聲音",
+    "聞到燒焦的氣味",
+    "本體部分變形或異常發熱"
+   ],
+   "steps": [
+    "應立即停止使用",
+    "拔下電源插頭"
+   ],
+   "warnings": [
+    "恐會導致冒煙、起火、觸電",
+    "不可將洗衣機拆卸、修理或改裝（P.5）"
+   ],
+   "callService": [
+    "請立即連絡本公司服務站進行檢查及修理"
+   ],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 46,
+   "pdfPage": 24,
+   "id": "wm-clothes-dark",
+   "kind": "故障排除",
+   "category": "衣物",
+   "symptom": "衣物變黑、泛黃、染色、發出異味",
+   "causes": [
+    "洗劑太少，掉落的污垢再次附著",
+    "柔軟劑過多殘留在衣物",
+    "容易褪色的衣物和其他衣物一起洗",
+    "自來水的鐵鏽、洗劑殘留、染色等使乾衣後衣物泛黃"
+   ],
+   "steps": [
+    "使用適量的洗劑、柔軟劑（P.23）",
+    "容易褪色的物品分開洗滌（P.15）",
+    "介意泛黃時建議使用「浸泡（約40℃）」行程（P.26）",
+    "嚴重時在約40℃溫水中放洗劑（約2匙）把衣物浸泡一夜再洗",
+    "仍洗不掉時，依漂白劑說明浸泡約2小時"
+   ],
+   "warnings": [
+    "因日曬造成的變色無法處理"
+   ],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 46,
+   "pdfPage": 24,
+   "id": "wm-lint",
+   "kind": "故障排除",
+   "category": "衣物",
+   "symptom": "衣服上有線屑、棉絮附著",
+   "causes": [
+    "容易產生線屑的物品（毛巾等）一起洗",
+    "洗衣槽的線屑堆積（特別是乾衣後）"
+   ],
+   "steps": [
+    "容易產生線屑的物品分開洗滌",
+    "洗清設定成「注水洗清」或增加洗清次數",
+    "每次都有線屑時，運轉「槽洗淨（約30℃）」行程（約3小時）",
+    "結束後進行排水過濾網的保養（P.41）"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 46,
+   "pdfPage": 24,
+   "id": "wm-stiff",
+   "kind": "故障排除",
+   "category": "衣物",
+   "symptom": "衣物洗完變得粗硬",
+   "causes": [
+    "滾筒式採用拍打式洗衣，毛巾等纖維可能倒塌而感到粗硬"
+   ],
+   "steps": [
+    "建議使用「柔和蓬鬆」（4.5kg 以下）",
+    "沾黏在洗衣槽而變粗硬時，設定「防止沾黏」（P.36）",
+    "仍介意時，轉至乾燥或脫水後設定「30分」定時乾衣後取出吊掛晾乾"
+   ],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 38,
+   "pdfPage": 20,
+   "id": "wm-m-quickrinse",
+   "kind": "保養",
+   "category": "洗衣槽",
+   "symptom": "快速槽洗清（洗衣前沖洗洗衣槽）",
+   "maintItem": "快速槽洗清（約5分鐘）",
+   "interval": "洗衣前",
+   "intervalDays": null,
+   "usageRule": {
+    "type": "perUse"
+   },
+   "steps": [
+    "打開水龍頭，不要放入衣物",
+    "啟動電源，按「槽保養」選擇「快速槽洗清」",
+    "按「啟動/暫停」，蜂鳴器響起就結束"
+   ],
+   "causes": [],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 38,
+   "pdfPage": 20,
+   "id": "wm-m-tankdry",
+   "kind": "保養",
+   "category": "洗衣槽",
+   "symptom": "槽乾燥（排除洗衣槽內的濕氣）",
+   "maintItem": "槽乾燥（約30分鐘）",
+   "interval": "約每週1次",
+   "intervalDays": 7,
+   "steps": [
+    "不要放入任何物品",
+    "啟動電源，按「槽保養」選擇「槽乾燥」",
+    "按「啟動/暫停」，蜂鳴器響起就結束"
+   ],
+   "causes": [],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 38,
+   "pdfPage": 20,
+   "id": "wm-m-tankwash",
+   "kind": "保養",
+   "category": "洗衣槽",
+   "symptom": "槽洗淨（預防黑黴菌和異味）",
+   "maintItem": "槽洗淨：高溫槽洗淨（約60℃）或用含氯系漂白劑／洗衣槽清潔劑槽洗淨",
+   "interval": "約每月1次，或「槽洗淨通知」閃爍時（運轉次數達40次時閃爍通知，P.13）",
+   "intervalDays": 30,
+   "usageRule": {
+    "type": "runs",
+    "runs": 40
+   },
+   "steps": [
+    "【不用洗劑：高溫槽洗淨】打開水龍頭、不放衣物，啟動電源，按「槽保養」選「高溫槽洗淨」，按「啟動/暫停」，蜂鳴器響起就結束（約2小時）",
+    "【用漂白劑：槽洗淨】打開水龍頭、不放衣物，保持空氣流通並戴橡膠手套",
+    "啟動電源，按「槽保養」選「槽洗淨」（選「槽洗淨（約30℃）」時再按「水溫」）",
+    "按「啟動/暫停」開始注水；注水結束後暫停",
+    "將衣物用含氯系漂白劑約200ml，或本公司洗衣槽清潔劑整瓶直接放入洗衣槽",
+    "關上門蓋，按「啟動/暫停」，蜂鳴器響起就結束"
+   ],
+   "warnings": [
+    "有刺激性氣味，請保持空氣流通並戴上橡膠手套（P.39）",
+    "含氧系漂白劑、廚房用含氯系漂白劑、市售含界面活性劑的洗衣槽清潔劑泡沫多，中途可能會排水（P.39）"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 40,
+   "pdfPage": 21,
+   "id": "wm-m-dryfilter",
+   "kind": "保養",
+   "category": "乾衣過濾網",
+   "symptom": "乾衣過濾網清除碎屑",
+   "maintItem": "乾衣過濾網清除碎屑",
+   "interval": "每次「乾衣」時、每次「蒸氣」時、「U04」顯示時、「乾衣過濾網」燈閃爍時",
+   "intervalDays": null,
+   "usageRule": {
+    "type": "perUse"
+   },
+   "steps": [
+    "不在運轉時拆下乾衣過濾網",
+    "用擰乾的毛巾清除乾衣過濾網及內側碎屑，機體內側也要擦拭",
+    "整個完全放進去裝回",
+    "網孔阻塞時以溫水洗淨再充分晾乾"
+   ],
+   "warnings": [
+    "不要用力摩擦，以免過濾網破損",
+    "未安裝乾衣過濾網時請勿運轉",
+    "乾衣過濾網破損時，請連絡購買的經銷商"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 41,
+   "pdfPage": 21,
+   "id": "wm-m-drainfilter",
+   "kind": "保養",
+   "category": "排水過濾網",
+   "symptom": "排水過濾網清除碎屑",
+   "maintItem": "排水過濾網清除碎屑",
+   "interval": "約每週1次，或「排水過濾網」燈閃爍時",
+   "intervalDays": 7,
+   "steps": [
+    "進行「脫水」運轉排掉洗衣槽內的水（P.29）",
+    "啟動電源、準備臉盆，旋轉手把（蜂鳴器響時不要拆下）",
+    "確認沒有多餘的水流出再拉出來",
+    "用刷子等清除碎屑",
+    "TOP 朝上對準插入，旋轉到標記對準為止"
+   ],
+   "warnings": [
+    "排水過濾網不可在運轉中拆下，洗衣槽內的水會大量溢出",
+    "橡膠墊圈鬆脫時務必裝回原位，以免漏水",
+    "請勿在鬆脫狀態下使用（會顯示 U18）"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 42,
+   "pdfPage": 22,
+   "id": "wm-m-autodose",
+   "kind": "保養",
+   "category": "自動投入",
+   "symptom": "自動投入槽、路徑保養",
+   "maintItem": "自動投入槽清洗＋「自動投入保養」",
+   "interval": "每3個月、超過1個月沒有使用時、改變洗劑／柔軟劑的品牌時",
+   "intervalDays": 90,
+   "steps": [
+    "打開水龍頭（不放入衣物），拆下槽和盒",
+    "用約40℃溫水清洗槽和蓋子",
+    "裝回原處，槽內裝入約40℃溫水",
+    "電源關的狀態下按住對應槽的按鍵再按電源，按「啟動/暫停」進行自動投入保養",
+    "取出槽倒掉殘留水，擦拭水分後裝回"
+   ],
+   "warnings": [
+    "不使用殘留的洗劑／柔軟劑",
+    "若槽傾倒，洗劑／柔軟劑可能會潑灑出來"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 42,
+   "pdfPage": 22,
+   "id": "wm-m-manualdose",
+   "kind": "保養",
+   "category": "自動投入",
+   "symptom": "手動投入口水洗",
+   "maintItem": "手動投入口水洗",
+   "interval": "弄髒時",
+   "intervalDays": null,
+   "steps": [
+    "取出盒，也把機體內側的髒污擦掉",
+    "一邊按住兩端的把手一邊拆下蓋子清潔",
+    "蓋子和盒裝回原處"
+   ],
+   "warnings": [
+    "請勿將污垢放著不管，會使柔軟劑不易流動而生成黴菌"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 40,
+   "pdfPage": 21,
+   "id": "wm-m-door",
+   "kind": "保養",
+   "category": "機體",
+   "symptom": "機體、門蓋邊緣擦拭",
+   "maintItem": "機體、門蓋邊緣擦拭",
+   "interval": "弄髒時",
+   "intervalDays": null,
+   "steps": [
+    "以柔軟的布擦拭門蓋邊緣周圍及內側的線屑、水滴、毛髮",
+    "掀開門蓋邊緣清除孔洞部雜物",
+    "嚴重的污垢用廚房用中性洗劑擦拭"
+   ],
+   "warnings": [
+    "請勿使用清潔劑、稀釋劑、汽油、酒精、煤油等"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 55,
+   "pdfPage": 28,
+   "id": "wm-m-inletfilter",
+   "kind": "保養",
+   "category": "給水過濾網",
+   "symptom": "給水過濾網清洗",
+   "maintItem": "給水過濾網清洗",
+   "interval": "出水狀態變差時；使用井水時雜質多需經常清洗",
+   "intervalDays": null,
+   "steps": [
+    "依 P.55 程序關水龍頭、排掉水管內的水",
+    "卸下水管清理給水過濾網",
+    "水平對準後鎖緊螺帽"
+   ],
+   "causes": [],
+   "warnings": [],
+   "callService": [],
+   "pending": false
+  },
+  {
+   "appliance": "洗衣機",
+   "brand": "Panasonic 國際牌",
+   "model": "NA-LX128EL／NA-LX128ER（滾筒式洗衣乾衣機）",
+   "source": "洗衣機.pdf",
+   "page": 5,
+   "pdfPage": 3,
+   "id": "wm-m-plug",
+   "kind": "保養",
+   "category": "電源",
+   "symptom": "電源插頭擦拭",
+   "maintItem": "以乾布擦拭電源插頭",
+   "interval": "定期（說明書未寫明週期）",
+   "intervalDays": null,
+   "steps": [
+    "定期以乾布擦拭插頭"
+   ],
+   "warnings": [
+    "插頭上若有灰塵堆積或水氣等，可能會使絕緣損壞而引起火災（P.5）"
+   ],
+   "causes": [],
+   "callService": [],
+   "pending": false
+  }
+ ]
+}
