@@ -202,13 +202,20 @@
   let pdfjsReady = null;
   function loadPdfJs() {
     if (pdfjsReady) return pdfjsReady;
-    pdfjsReady = new Promise((resolve, reject) => {
+    // pdf.js 3.11.174：先從 jsDelivr 載入，失敗再試 cdnjs
+    const CDNS = [
+      'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/',
+      'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/'
+    ];
+    const tryLoad = i => new Promise((resolve, reject) => {
+      if (i >= CDNS.length) return reject(new Error('pdf.js 載入失敗，請確認網路連線'));
       const s = document.createElement('script');
-      s.src = 'vendor/pdfjs/pdf.min.js';
-      s.onload = () => { window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'vendor/pdfjs/pdf.worker.min.js'; resolve(window.pdfjsLib); };
-      s.onerror = () => { pdfjsReady = null; reject(new Error('pdf.js 載入失敗，請確認網路連線')); };
+      s.src = CDNS[i] + 'pdf.min.js';
+      s.onload = () => { window.pdfjsLib.GlobalWorkerOptions.workerSrc = CDNS[i] + 'pdf.worker.min.js'; resolve(window.pdfjsLib); };
+      s.onerror = () => { s.remove(); tryLoad(i + 1).then(resolve, reject); };
       document.head.appendChild(s);
     });
+    pdfjsReady = tryLoad(0).catch(err => { pdfjsReady = null; throw err; });
     return pdfjsReady;
   }
 
