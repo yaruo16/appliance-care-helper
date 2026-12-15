@@ -150,7 +150,7 @@
   }
 
   /* ───────── 2 保養計畫 ───────── */
-  const SRC = { manual: '<span class="src src-manual">說明書</span>', site: '<span class="src src-site">網站建議・非說明書內容</span>', user: '<span class="src src-user">自行輸入</span>' };
+  const SRC = { manual: '<span class="src src-manual">說明書</span>', site: '<span class="src src-site">網站建議・非說明書內容</span>', user: '<span class="src src-user">自行輸入</span>', mine: '<span class="src src-user">我的說明書（已確認）</span>' };
   function pageText(e) {
     if (e.page) return pageRef(e);
     if (e.pdfPage) return `📖 我的說明書 PDF 第 ${e.pdfPage} 頁`;
@@ -169,7 +169,7 @@
     const fmt = d => `${d.getMonth() + 1}/${d.getDate()}`;
     let html = `<h2 class="sub">${Plan.ymd(plan.start)} 起，未來 12 個月的保養計畫</h2>
       <div class="actions row"><button type="button" class="btn btn-red" id="icsBtn">匯出 .ics 加入手機行事曆</button><button type="button" class="btn" id="printBtn">列印</button></div>
-      <div class="legend">標示說明：${SRC.manual}照說明書　${SRC.site}說明書沒寫，網站提供的建議　${SRC.user}你自己填的</div>
+      <div class="legend">標示說明：${SRC.manual}照說明書　${SRC.site}說明書沒寫，網站提供的建議　${SRC.user}你自己填的　${SRC.mine}從你上傳的說明書找到、你按過確認的</div>
       <p class="note">共 ${plan.schedules.length} 個定期項目、${plan.events.length} 次保養。</p>`;
     if (plan.perUse.length) html += `<div class="boxlist"><h3>■ 每次使用時要做（不排進月曆）</h3><ul>${plan.perUse.map(p => `<li><b>【${h(p.appliance)}】${h(p.item)}</b>：${h(p.interval)}${p.freqNote ? `（${h(p.freqNote)}）` : ''}　<small>${h(pageText(p))}</small></li>`).join('')}</ul></div>`;
     if (plan.asNeeded.length) html += `<div class="boxlist"><h3>■ 視情況處理（說明書沒有固定週期）</h3><ul>${plan.asNeeded.map(p => `<li><b>【${h(p.appliance)}】${h(p.item)}</b>：${h(p.why || p.interval)}　<small>${h(pageText(p))}</small></li>`).join('')}</ul></div>`;
@@ -307,7 +307,7 @@
           const c = m.candidates[Number(b.dataset.i)];
           const item = prompt('保養項目名稱（可修改）', (c.sentence || c.context).replace(/\s+/g, '').slice(0, 30));
           if (!item) return;
-          m.maint.push({ id: Date.now().toString(36), item, intervalDays: c.intervalDays, page: c.page, note: `說明書原文：${c.sentence || c.context}` });
+          m.maint.push({ id: Date.now().toString(36), item, intervalDays: c.intervalDays, page: c.page, note: `說明書原文：${c.sentence || c.context}`, fromPdf: true });
           await saveManual(m);
         } else if (b.dataset.act === 'delmaint') {
           m.maint = m.maint.filter(x => x.id !== b.dataset.mid);

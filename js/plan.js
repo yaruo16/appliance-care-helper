@@ -65,7 +65,7 @@
       for (const x of (m.maint || [])) {
         const ref = { appliance: m.name, brand: [m.brand, m.model].filter(Boolean).join(' '), item: x.item, steps: x.note ? [x.note] : [], warnings: [], page: null, pdfPage: x.page || null, interval: `每 ${x.intervalDays} 天`, id: 'u-' + m.id + '-' + x.id };
         if (!x.intervalDays) { asNeeded.push(ref); continue; }
-        schedules.push({ ...ref, everyDays: x.intervalDays, source: 'user', rule: `自行輸入：每 ${x.intervalDays} 天一次${x.page ? `（說明書 PDF 第 ${x.page} 頁）` : ''}` });
+        schedules.push({ ...ref, everyDays: x.intervalDays, source: x.fromPdf ? 'mine' : 'user', rule: x.fromPdf ? `你的說明書：每 ${x.intervalDays} 天一次（PDF 第 ${x.page} 頁，加入時已確認）` : `自行輸入：每 ${x.intervalDays} 天一次${x.page ? `（說明書 PDF 第 ${x.page} 頁）` : ''}` });
       }
     }
 
@@ -110,7 +110,7 @@
     const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//appliance-care-helper//ZH-TW', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:家電保養計畫'];
     plan.events.forEach((e, i) => {
       const d = ymd(e.date).replace(/-/g, ''), d2 = ymd(addDays(e.date, 1)).replace(/-/g, '');
-      const src = e.source === 'manual' ? '來源：說明書' : e.source === 'site' ? '來源：網站建議（非說明書內容）' : '來源：自行輸入';
+      const src = e.source === 'manual' ? '來源：說明書' : e.source === 'site' ? '來源：網站建議（非說明書內容）' : e.source === 'mine' ? '來源：我的說明書（已確認）' : '來源：自行輸入';
       const pg = e.page ? `說明書第 ${e.page} 頁（PDF 第 ${e.pdfPage} 頁）` : e.pdfPage ? `PDF 第 ${e.pdfPage} 頁` : '';
       const desc = [src, e.rule, e.siteNote, '做法：', ...(e.steps || []).map((s, k) => `${k + 1}. ${s}`), pg].filter(Boolean).join('\n');
       lines.push('BEGIN:VEVENT', `UID:${e.id}-${d}-${i}@appliance-care-helper`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${d2}`,
