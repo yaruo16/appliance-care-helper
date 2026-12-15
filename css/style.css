@@ -39,7 +39,7 @@ a { color: var(--red-dark); }
 .nav a.on i { background: var(--red); color: #fff; }
 
 main { max-width: 1040px; margin: 0 auto; padding: 20px 16px 40px; }
-.page { background: var(--paper); border: 1px solid var(--line); padding: 28px 28px 36px; position: relative; min-height: 60vh; }
+.page { scroll-margin-top: 260px; background: var(--paper); border: 1px solid var(--line); padding: 28px 28px 36px; position: relative; min-height: 60vh; }
 .page::after { content: attr(data-pageno); position: absolute; bottom: 10px; right: 20px; color: #999; font-size: .8rem; }
 
 /* ── 章節標題 ── */
@@ -167,7 +167,10 @@ table.mt { border-collapse: collapse; width: 100%; margin: 8px 0; }
 /* ── 手機 ── */
 @media (max-width: 680px) {
   :root { font-size: 17px; }
-  .menu-btn { display: block; }
+  .menu-btn { display: block; white-space: nowrap; flex: 0 0 auto; }
+  .brand-text small { display: none; }
+  .brand-text b { font-size: 1.05rem; }
+  .brand-mark { width: 38px; height: 38px; font-size: 22px; }
   .nav { display: none; flex-direction: column; padding-bottom: 8px; }
   .nav.open { display: flex; }
   .nav a { border-top: 0; border-left: 4px solid transparent; }
