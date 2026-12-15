@@ -27,7 +27,8 @@
   /* ───────── 載入資料 ───────── */
   async function init() {
     route();
-    const [kb, syn] = await Promise.all([fetch('data/kb.json').then(r => r.json()), fetch('data/synonyms.json').then(r => r.json())]);
+    const DATA_V = '5'; // 資料更新時改這個號碼，避免瀏覽器用快取的舊資料
+    const [kb, syn] = await Promise.all([fetch('data/kb.json?v=' + DATA_V).then(r => r.json()), fetch('data/synonyms.json?v=' + DATA_V).then(r => r.json())]);
     state.kb = kb; state.syn = syn;
     state.engine = new ACSearch.Engine(syn);
     try { state.manuals = await MyStore.Store.all(); } catch (e) { console.warn(e); state.manuals = []; }
