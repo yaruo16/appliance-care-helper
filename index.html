@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家電說明書小管家</title>
+<meta name="description" content="把家電說明書變成可以用口語問的知識庫：故障診斷、保養計畫、加入自己的說明書。純前端，資料只存在你的瀏覽器。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23c8102e'/%3E%3Crect x='14' y='10' width='36' height='44' rx='3' fill='%23fff'/%3E%3Crect x='20' y='18' width='24' height='4' fill='%23111'/%3E%3Crect x='20' y='28' width='24' height='3' fill='%23111'/%3E%3Crect x='20' y='36' width='16' height='3' fill='%23111'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#home" aria-label="回首頁">
+      <span class="brand-mark" aria-hidden="true">說</span>
+      <span class="brand-text"><b>家電說明書小管家</b><small>APPLIANCE CARE HELPER · 使用說明書</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">目錄</button>
+  </div>
+  <nav id="nav" class="nav" aria-label="主要功能">
+    <a href="#home" data-route="home"><i>0</i>首頁</a>
+    <a href="#diagnose" data-route="diagnose"><i>1</i>故障診斷</a>
+    <a href="#plan" data-route="plan"><i>2</i>保養計畫</a>
+    <a href="#mine" data-route="mine"><i>3</i>我的說明書</a>
+    <a href="#kb" data-route="kb"><i>附</i>知識庫瀏覽</a>
+  </nav>
+</header>
+
+<main id="main">
+<!-- ═══════════ 首頁 ═══════════ -->
+<section id="home" class="page" data-page="home">
+  <div class="cover">
+    <p class="cover-kicker">使用說明書　第 1 版</p>
+    <h1>家電出狀況，<br>不用再翻厚厚的說明書。</h1>
+    <p class="lead">用平常講話的方式描述問題，例如「冷氣吹不冷還一直滴水」，系統會從說明書找出對應的段落、處理步驟和頁碼。</p>
+    <form class="quick" id="quickForm">
+      <label for="quickInput" class="sr">描述家電狀況</label>
+      <input id="quickInput" type="text" placeholder="例如：洗衣機脫水不轉" autocomplete="off">
+      <button type="submit" class="btn btn-red">開始診斷</button>
+    </form>
+  </div>
+
+  <h2 class="chap"><span>目次</span>三個主要功能</h2>
+  <div class="toc">
+    <a class="toc-card" href="#diagnose">
+      <span class="toc-no">1</span>
+      <span><b>故障診斷</b><br>口語描述狀況，列出最相符的 1–3 個解決方案，附處理步驟、安全警告與說明書頁碼。</span>
+    </a>
+    <a class="toc-card" href="#plan">
+      <span class="toc-no">2</span>
+      <span><b>保養計畫</b><br>依說明書的保養週期和你的使用頻率，排出未來 12 個月的保養項目，可匯出到手機行事曆。</span>
+    </a>
+    <a class="toc-card" href="#mine">
+      <span class="toc-no">3</span>
+      <span><b>我的說明書</b><br>上傳自己家裡的說明書 PDF，之後的診斷和保養計畫都會一起納入。</span>
+    </a>
+  </div>
+
+  <h2 class="chap"><span>附</span>目前內建的說明書</h2>
+  <div id="builtinList" class="builtin"></div>
+  <p class="note">本網站只整理說明書上寫的內容，每一筆都標註頁碼。說明書沒寫的事情，系統會直接說找不到，不會自己編答案。</p>
+</section>
+
+<!-- ═══════════ 1 故障診斷 ═══════════ -->
+<section id="diagnose" class="page" data-page="diagnose" hidden>
+  <h1 class="chap-title"><span class="no">1</span>故障診斷</h1>
+  <form id="diagForm" class="panel">
+    <label for="diagText" class="lbl">請描述家電的狀況</label>
+    <textarea id="diagText" rows="3" placeholder="例如：冷氣吹不冷還一直滴水"></textarea>
+    <div class="row">
+      <label for="diagApp" class="lbl-inline">哪一台家電？</label>
+      <select id="diagApp"></select>
+      <button type="submit" class="btn btn-red">找解決方法</button>
+    </div>
+    <div class="chips" aria-label="範例">
+      <span class="chips-title">試試看：</span>
+      <button type="button" class="chip">冷氣吹不冷還一直滴水</button>
+      <button type="button" class="chip">冷氣有霉味</button>
+      <button type="button" class="chip">洗衣機脫水不轉</button>
+      <button type="button" class="chip">衣服烘不乾</button>
+      <button type="button" class="chip">洗衣機顯示 U11</button>
+    </div>
+  </form>
+  <div id="diagResult" aria-live="polite"></div>
+</section>
+
+<!-- ═══════════ 2 保養計畫 ═══════════ -->
+<section id="plan" class="page" data-page="plan" hidden>
+  <h1 class="chap-title"><span class="no">2</span>保養計畫</h1>
+  <form id="planForm" class="panel no-print">
+    <fieldset>
+      <legend>步驟 1　選擇要納入的家電</legend>
+      <div id="planApps" class="checks"></div>
+    </fieldset>
+    <fieldset>
+      <legend>步驟 2　開始日期與使用頻率</legend>
+      <div class="grid2">
+        <label>開始日期<input type="date" id="planStart"></label>
+        <label>冷氣每天開幾小時<input type="number" id="acHours" min="0" max="24" step="1" value="8"></label>
+        <label>洗衣機每週洗幾次<input type="number" id="wmRuns" min="0" max="30" step="1" value="5"></label>
+        <label>每週用幾次乾衣／蒸氣<input type="number" id="wmDry" min="0" max="30" step="1" value="2"></label>
+      </div>
+    </fieldset>
+    <button type="submit" class="btn btn-red">產生 12 個月保養計畫</button>
+  </form>
+  <div id="planResult"></div>
+</section>
+
+<!-- ═══════════ 3 我的說明書 ═══════════ -->
+<section id="mine" class="page" data-page="mine" hidden>
+  <h1 class="chap-title"><span class="no">3</span>我的說明書</h1>
+  <div class="privacy">
+    <b>隱私說明</b>　你上傳的 PDF 只在這台裝置的瀏覽器裡解析，整理後的內容存在瀏覽器的 IndexedDB，<b>不會上傳到任何伺服器</b>。換瀏覽器或清除網站資料就會不見，可以用下方的「匯出」備份。
+  </div>
+  <form id="uploadForm" class="panel">
+    <h2 class="sub">新增說明書（只支援 PDF）</h2>
+    <label class="lbl" for="pdfFile">說明書 PDF 檔</label>
+    <input type="file" id="pdfFile" accept="application/pdf,.pdf" required>
+    <div class="grid3">
+      <label>家電名稱<input type="text" id="mName" placeholder="例如：除濕機" required></label>
+      <label>品牌<input type="text" id="mBrand" placeholder="例如：Panasonic"></label>
+      <label>型號<input type="text" id="mModel" placeholder="例如：F-Y16EN"></label>
+    </div>
+    <button type="submit" class="btn btn-red">解析並加入</button>
+    <p id="uploadStatus" class="status" aria-live="polite"></p>
+  </form>
+  <div id="myManuals"></div>
+  <div class="panel">
+    <h2 class="sub">備份與還原</h2>
+    <div class="row">
+      <button type="button" class="btn" id="exportBtn">匯出我的知識庫（JSON）</button>
+      <label class="btn" for="importFile">匯入 JSON</label>
+      <input type="file" id="importFile" accept="application/json,.json" class="sr">
+    </div>
+    <p id="ioStatus" class="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- ═══════════ 附錄 知識庫瀏覽 ═══════════ -->
+<section id="kb" class="page" data-page="kb" hidden>
+  <h1 class="chap-title"><span class="no">附</span>知識庫瀏覽</h1>
+  <div class="panel row">
+    <label class="lbl-inline" for="kbApp">家電</label>
+    <select id="kbApp"></select>
+    <label class="lbl-inline" for="kbKind">分類</label>
+    <select id="kbKind">
+      <option value="">全部</option>
+      <option>故障排除</option><option>錯誤代碼</option><option>非故障現象</option><option>安全</option><option>保養</option>
+    </select>
+    <input type="search" id="kbFilter" placeholder="關鍵字篩選" aria-label="關鍵字篩選">
+  </div>
+  <p id="kbCount" class="note"></p>
+  <div id="kbList"></div>
+</section>
+</main>
+
+<footer class="foot">
+  <p>家電說明書小管家　成大生成式 AI 期末專案　｜　內容整理自原廠使用說明書，僅供參考；涉及電氣、冷媒與拆裝的維修請交給原廠或專業人員。</p>
+</footer>
+
+<script src="js/search.js"></script>
+<script src="js/store.js"></script>
+<script src="js/plan.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
