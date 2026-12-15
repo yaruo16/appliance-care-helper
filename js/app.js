@@ -201,7 +201,7 @@
   }
 
   /* ───────── 3 我的說明書 ───────── */
-  let pdfjsReady = null;
+  let pdfjsReady = null, pdfCMapUrl = null;
   function loadPdfJs() {
     if (pdfjsReady) return pdfjsReady;
     // pdf.js 3.11.174：先從 jsDelivr 載入，失敗再試 cdnjs
@@ -209,11 +209,16 @@
       'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/',
       'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/'
     ];
+    // 中文 PDF 常用沒有內嵌的字型，需要 CMap 才能把字讀出來
+    const CMAPS = [
+      'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/cmaps/',
+      'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/cmaps/'
+    ];
     const tryLoad = i => new Promise((resolve, reject) => {
       if (i >= CDNS.length) return reject(new Error('pdf.js 載入失敗，請確認網路連線'));
       const s = document.createElement('script');
       s.src = CDNS[i] + 'pdf.min.js';
-      s.onload = () => { window.pdfjsLib.GlobalWorkerOptions.workerSrc = CDNS[i] + 'pdf.worker.min.js'; resolve(window.pdfjsLib); };
+      s.onload = () => { window.pdfjsLib.GlobalWorkerOptions.workerSrc = CDNS[i] + 'pdf.worker.min.js'; pdfCMapUrl = CMAPS[i]; resolve(window.pdfjsLib); };
       s.onerror = () => { s.remove(); tryLoad(i + 1).then(resolve, reject); };
       document.head.appendChild(s);
     });
@@ -224,7 +229,7 @@
   async function readPdf(file, onProgress) {
     const lib = await loadPdfJs();
     const buf = await file.arrayBuffer();
-    const pdf = await lib.getDocument({ data: buf }).promise;
+    const pdf = await lib.getDocument({ data: buf, cMapUrl: pdfCMapUrl, cMapPacked: true }).promise;
     const pages = [];
     for (let i = 1; i <= pdf.numPages; i++) {
       const page = await pdf.getPage(i);
